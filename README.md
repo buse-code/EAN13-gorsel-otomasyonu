@@ -1,0 +1,1 @@
+# EAN13-gorsel-otomasyonu
